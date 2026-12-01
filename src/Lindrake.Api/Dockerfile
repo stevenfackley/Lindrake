@@ -81,7 +81,7 @@ COPY src/ src/
 RUN dotnet publish src/Lindrake.Api/Lindrake.Api.csproj -c Release -o /app/publish
 
 # -- Runtime Stage
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 
 # Create non-root user for security (Debian-based aspnet image)
