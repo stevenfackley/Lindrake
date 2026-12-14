@@ -27,6 +27,12 @@ updates:
       api-images:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+    ignore:
+      # Majors deferred, tracked in #131.
+      - dependency-name: "dotnet/aspnet"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "dotnet/sdk"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: docker
     directory: /src/Lindrake.Web
@@ -36,6 +42,10 @@ updates:
       web-images:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+    ignore:
+      # Majors deferred, tracked in #131.
+      - dependency-name: "dotnet/sdk"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
