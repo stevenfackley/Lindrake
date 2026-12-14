@@ -13,9 +13,6 @@
       "Bash(dotnet format:*)",
       "Bash(dotnet publish:*)",
       "Bash(dotnet restore:*)",
-      "Bash(kubectl get:*)",
-      "Bash(kubectl logs:*)",
-      "Bash(helm template:*)",
       "Bash(aws ecr:*)"
     ],
     "deny": [
